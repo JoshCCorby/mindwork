@@ -17,6 +17,8 @@ case "${1:-}" in
   '') ;;
   *) echo "Use ./install.sh --help" >&2; exit 1 ;;
 esac
+echo "This legacy installer links only the optional journal review."
+echo 'For the full plugin, run claude --plugin-dir "$PWD" from the repository root.'
 test -f "$source_dir/SKILL.md"
 mkdir -p "$folder"
 if [ -L "$target" ] && [ "$(readlink "$target")" = "$source_dir" ]; then

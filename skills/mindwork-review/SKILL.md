@@ -1,7 +1,7 @@
 ---
 name: mindwork-review
 description: Help a journal writer revisit one impression of their week using only the passages they choose. Use for a weekly journal reread, finding exceptions to a belief, or a Mindwork review packet.
-allowed-tools: Read
+disable-model-invocation: true
 ---
 
 # A second read

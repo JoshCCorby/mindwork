@@ -1,16 +1,18 @@
 {
   "name": "mindwork",
-  "description": "Revisit a first impression of the week using passages from your own journal.",
-  "version": "2.0.0-alpha.1",
+  "description": "Talk through a hard decision, an argument or a worry with Claude. Get a candid second opinion, rehearse a conversation, or just vent.",
+  "version": "2.0.0-alpha.2",
   "author": {
-    "name": "Tolga"
+    "name": "JoshCCorby"
   },
   "homepage": "https://github.com/JoshCCorby/mindwork",
   "repository": "https://github.com/JoshCCorby/mindwork",
   "license": "MIT",
   "keywords": [
-    "journaling",
-    "weekly-review",
-    "self-reflection"
+    "second-opinion",
+    "decisions",
+    "relationships",
+    "reflection",
+    "journaling"
   ]
 }
