@@ -1,12 +1,16 @@
 {
   "name": "mindwork",
-  "description": "Therapy session analysis and personal journaling toolkit. Transcribe recordings, extract patterns, track progress, and gain insights from your mental wellness journey.",
-  "version": "1.0.0",
+  "description": "Revisit a first impression of the week using passages from your own journal.",
+  "version": "2.0.0-alpha.1",
   "author": {
     "name": "Tolga"
   },
-  "homepage": "https://github.com/tolgaio/mindwork",
-  "repository": "https://github.com/tolgaio/mindwork",
+  "homepage": "https://github.com/JoshCCorby/mindwork",
+  "repository": "https://github.com/JoshCCorby/mindwork",
   "license": "MIT",
-  "keywords": ["therapy", "journaling", "mental-health", "transcription", "analysis", "self-reflection"]
+  "keywords": [
+    "journaling",
+    "weekly-review",
+    "self-reflection"
+  ]
 }
